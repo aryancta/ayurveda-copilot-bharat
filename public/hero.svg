@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#fff7ed"/><stop offset="1" stop-color="#f1f8e9"/></linearGradient>
+  </defs>
+  <rect width="900" height="300" fill="url(#bg)"/>
+  <g font-family="Noto Sans Devanagari, serif">
+    <text x="60" y="80" font-size="36" font-weight="700" fill="#7c2d12">/A0M5G& 89>/ ->0$</text>
+    <text x="60" y="130" font-size="22" fill="#9a3412">Grounded · Bilingual · Benchmarked</text>
+    <text x="60" y="170" font-size="14" fill="#558b2f">Charaka Samhit · Sushruta Samhit · Ashtanga H[daya · AYUSH formularies</text>
+  </g>
+  <g transform="translate(680,60)">
+    <circle cx="90" cy="90" r="85" fill="#fef9c3" stroke="#facc15" stroke-width="2"/>
+    <path d="M90 30 C 60 50, 50 90, 90 150 C 130 90, 120 50, 90 30 Z" fill="#aed581" stroke="#558b2f" stroke-width="2"/>
+    <path d="M90 50 L 90 140" stroke="#558b2f" stroke-width="2"/>
+  </g>
+</svg>

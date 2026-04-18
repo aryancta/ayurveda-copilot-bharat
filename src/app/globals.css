@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 39 45% 97%;
+    --foreground: 24 40% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 40% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 40% 12%;
+    --primary: 22 92% 44%;
+    --primary-foreground: 40 50% 97%;
+    --secondary: 40 45% 92%;
+    --secondary-foreground: 24 50% 18%;
+    --muted: 36 30% 93%;
+    --muted-foreground: 24 15% 42%;
+    --accent: 92 45% 40%;
+    --accent-foreground: 40 50% 97%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 40 50% 97%;
+    --border: 30 30% 86%;
+    --input: 30 30% 88%;
+    --ring: 22 92% 44%;
+    --radius: 0.6rem;
+  }
+
+  .dark {
+    --background: 24 30% 8%;
+    --foreground: 40 45% 96%;
+    --card: 24 25% 11%;
+    --card-foreground: 40 45% 96%;
+    --popover: 24 25% 11%;
+    --popover-foreground: 40 45% 96%;
+    --primary: 22 92% 54%;
+    --primary-foreground: 24 40% 10%;
+    --secondary: 24 20% 16%;
+    --secondary-foreground: 40 45% 96%;
+    --muted: 24 20% 16%;
+    --muted-foreground: 40 15% 70%;
+    --accent: 92 40% 42%;
+    --accent-foreground: 40 45% 96%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 40 45% 96%;
+    --border: 24 20% 22%;
+    --input: 24 20% 22%;
+    --ring: 22 92% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  .font-devanagari {
+    font-family: "Noto Sans Devanagari", "Sanskrit 2003", serif;
+  }
+}
+
+@layer components {
+  .bhasha-gradient {
+    background: radial-gradient(
+        1200px 600px at 90% -10%,
+        hsla(22, 92%, 54%, 0.18),
+        transparent 60%
+      ),
+      radial-gradient(
+        900px 500px at -10% 110%,
+        hsla(92, 45%, 40%, 0.18),
+        transparent 60%
+      ),
+      linear-gradient(180deg, hsla(39, 45%, 97%, 1), hsla(40, 45%, 94%, 1));
+  }
+  .paper {
+    background-color: #fdf6e3;
+    background-image: repeating-linear-gradient(
+        0deg,
+        rgba(124, 45, 18, 0.035) 0px,
+        rgba(124, 45, 18, 0.035) 1px,
+        transparent 1px,
+        transparent 28px
+      ),
+      radial-gradient(
+        600px 300px at 100% 0%,
+        rgba(234, 88, 12, 0.08),
+        transparent 70%
+      );
+  }
+  .shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent
+    );
+    animation: shimmer 2s infinite;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full border border-border bg-secondary/70 px-2.5 py-0.5 text-xs font-medium text-secondary-foreground;
+  }
+}
+
+/* Inline citation pill used in assistant responses */
+.cite {
+  @apply inline-flex items-center gap-1 rounded-md border border-saffron-300 bg-saffron-100 px-1.5 py-0.5 text-[11px] font-semibold text-saffron-800 align-middle cursor-pointer hover:bg-saffron-200 transition-colors;
+}
+.uncertain {
+  @apply rounded-md border border-amber-300 bg-amber-50 px-2 py-1 text-xs text-amber-900;
+}

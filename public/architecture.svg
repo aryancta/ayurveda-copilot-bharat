@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Architecture">
+  <defs>
+    <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+    <linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#aed581"/><stop offset="1" stop-color="#689f38"/></linearGradient>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#9a3412"/></marker>
+  </defs>
+  <rect width="900" height="360" fill="#fffaf1"/>
+  <text x="450" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412" font-family="system-ui">Ayurveda Copilot Bharat · Databricks Architecture</text>
+
+  <g font-family="system-ui">
+    <rect x="20" y="140" width="140" height="80" rx="10" fill="#fff" stroke="#fb923c"/>
+    <text x="90" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">Next.js · Vercel</text>
+    <text x="90" y="188" text-anchor="middle" font-size="10" fill="#555">UI · consult · scoreboard</text>
+
+    <rect x="200" y="140" width="130" height="80" rx="10" fill="#fff" stroke="#fb923c"/>
+    <text x="265" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">AI Gateway</text>
+    <text x="265" y="188" text-anchor="middle" font-size="10" fill="#555">guardrails</text>
+
+    <rect x="370" y="60" width="240" height="240" rx="12" fill="url(#s)" opacity=".2" stroke="#f97316"/>
+    <text x="490" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">Mosaic AI Agent Framework</text>
+    <rect x="390" y="100" width="200" height="34" rx="6" fill="#fff" stroke="#fb923c"/><text x="490" y="122" text-anchor="middle" font-size="11" fill="#9a3412">router</text>
+    <rect x="390" y="142" width="200" height="34" rx="6" fill="#fff" stroke="#fb923c"/><text x="490" y="164" text-anchor="middle" font-size="11" fill="#9a3412">vector search (k=4)</text>
+    <rect x="390" y="184" width="200" height="34" rx="6" fill="#fff" stroke="#fb923c"/><text x="490" y="206" text-anchor="middle" font-size="11" fill="#9a3412">grounded synthesis</text>
+    <rect x="390" y="226" width="200" height="34" rx="6" fill="#fff" stroke="#fb923c"/><text x="490" y="248" text-anchor="middle" font-size="11" fill="#9a3412">safety guardrails</text>
+
+    <rect x="650" y="50" width="200" height="70" rx="10" fill="url(#n)" opacity=".2" stroke="#689f38"/><text x="750" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#33691e">Vector Search</text><text x="750" y="100" text-anchor="middle" font-size="10" fill="#555">ayurveda.texts.chunks</text>
+
+    <rect x="650" y="140" width="200" height="70" rx="10" fill="#fff" stroke="#689f38"/><text x="750" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#33691e">Model Serving</text><text x="750" y="190" text-anchor="middle" font-size="10" fill="#555">Sarvam-M (external)</text>
+
+    <rect x="650" y="230" width="200" height="70" rx="10" fill="#fff" stroke="#689f38"/><text x="750" y="260" text-anchor="middle" font-size="12" font-weight="700" fill="#33691e">MLflow 3 · BhashaBench</text><text x="750" y="280" text-anchor="middle" font-size="10" fill="#555">runs · traces · metrics</text>
+
+    <g stroke="#9a3412" stroke-width="1.5" fill="none" marker-end="url(#a)">
+      <path d="M160 180 L200 180"/>
+      <path d="M330 180 L370 180"/>
+      <path d="M610 140 L650 100"/>
+      <path d="M610 180 L650 170"/>
+      <path d="M610 220 L650 255"/>
+    </g>
+  </g>
+</svg>
